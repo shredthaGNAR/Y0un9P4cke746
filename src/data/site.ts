@@ -13,16 +13,16 @@ export const template = {
 };
 
 export const profile = {
-  name: 'Alex Morgan',
-  shortName: 'Alex',
-  initials: 'AM',
+  name: 'Lucas McKay',
+  shortName: 'Lucas',
+  initials: 'GLM',
   role: 'AI Product Engineer',
-  location: 'Berlin, Germany',
+  location: 'Santa Barbara, California',
   availability: 'Open to remote AI engineering roles',
-  email: 'hello@example.com',
+  email: 'notme@bestcoastcreative.tech',
   bio: 'AI engineer building evaluated LLM applications, retrieval systems, and dependable ML products.',
   resume: '/resume-placeholder.pdf',
-  portrait: '/avatar-placeholder.svg',
+  portrait: '/portrait.webp',
 };
 
 export const socialLinks = [

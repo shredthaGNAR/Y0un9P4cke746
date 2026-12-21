@@ -752,7 +752,7 @@
   .portrait-card { position: relative; min-height: 430px; grid-column: 1 / -1; margin: 10px 0 0; color: white; background: var(--violet); border-radius: 24px; overflow: hidden; isolation: isolate; }
   .portrait-card::before { content: ''; position: absolute; z-index: -1; top: -120px; right: -65px; width: 410px; height: 410px; background: var(--aqua); border-radius: 50%; opacity: .9; }
   .portrait-card::after { content: ''; position: absolute; z-index: -1; inset: 0; opacity: .18; background-image: linear-gradient(rgba(255,255,255,.45) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.45) 1px, transparent 1px); background-size: 34px 34px; mask-image: linear-gradient(90deg, black, transparent 78%); }
-  .portrait-card img { position: absolute; z-index: 1; right: 3%; bottom: -1px; width: min(46%, 300px); height: 94%; object-fit: contain; object-position: bottom; filter: drop-shadow(0 20px 24px rgba(22,21,27,.2)); }
+  .portrait-card img { position: absolute; z-index: 1; right: 3%; bottom: -1px; width: min(46%, 300px); height: 90%; object-fit: cover; object-position: 50% 20%; border-radius: 20px 20px 0 0; box-shadow: 0 20px 40px rgba(22,21,27,.28); }
   .portrait-copy { position: relative; z-index: 2; width: 56%; height: 100%; min-height: 430px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; padding: 38px; }
   .portrait-copy > span { color: rgba(255,255,255,.64); font-size: .57rem; font-weight: 780; letter-spacing: .11em; text-transform: uppercase; }
   .portrait-copy > strong { margin-top: 24px; font-family: var(--font-serif); font-size: clamp(2rem,3.2vw,3.4rem); font-weight: 500; line-height: 1.02; letter-spacing: -.04em; }
@@ -1016,7 +1016,7 @@
     .builder-card { min-height: 390px; }
     .portrait-card { min-height: 390px; grid-column: auto; }
     .portrait-copy { width: 62%; min-height: 390px; padding: 27px; }
-    .portrait-card img { right: -8%; width: 56%; height: 90%; }
+    .portrait-card img { right: 14px; width: 40%; height: 72%; }
     .portrait-copy > strong { font-size: 2rem; }
     .portrait-mark { right: 14px; bottom: 14px; }
     .contact-section { width: calc(100% - 16px); padding: 36px 22px; border-radius: 24px; }
