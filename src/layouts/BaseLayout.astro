@@ -5,7 +5,7 @@ import '@fontsource-variable/instrument-sans/wght.css';
 import '@fontsource-variable/newsreader/wght.css';
 import '@fontsource-variable/newsreader/wght-italic.css';
 import '../styles/global.css';
-import { profile, socialLinks } from '../data/site';
+import { business, profile, socialLinks } from '../data/site';
 
 interface Props {
   title?: string;
@@ -21,7 +21,7 @@ const {
   title = `${profile.name} — ${profile.role}`,
   description = profile.bio,
   image = '/og-cover.png',
-  imageAlt = `${profile.name}, ${profile.role} — portfolio preview`,
+  imageAlt = `${business.name} — ${profile.name}, ${profile.role} in ${profile.location}`,
   type = 'website',
   noindex = false,
   schema,
@@ -41,7 +41,8 @@ const personSchema = {
   image: new URL(profile.portrait, Astro.site).toString(),
   email: `mailto:${profile.email}`,
   sameAs: socialLinks.map((item) => item.href),
-  knowsAbout: ['Generative AI', 'Retrieval-augmented generation', 'Agentic AI', 'Machine learning systems', 'MLOps', 'AI product engineering'],
+  worksFor: { '@type': 'Organization', name: business.name, url: business.url },
+  knowsAbout: ['Web design', 'Web development', 'Responsive design', 'Accessibility', 'Search engine optimization', 'Website hosting'],
   homeLocation: {
     '@type': 'Place',
     name: profile.location,
@@ -51,7 +52,7 @@ const websiteSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   '@id': new URL('/#website', Astro.site).toString(),
-  name: `${profile.name} — Portfolio`,
+  name: business.name,
   url: siteUrl,
   description: profile.bio,
   inLanguage: 'en',
@@ -104,11 +105,10 @@ const jsonLd = noindex
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="manifest" href="/site.webmanifest" />
-    <link rel="alternate" type="application/pdf" href={profile.resume} title={`${profile.name} resume`} />
     <meta name="robots" content={noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'} />
 
     <meta property="og:type" content={type} />
-    <meta property="og:site_name" content={`${profile.name} — Portfolio`} />
+    <meta property="og:site_name" content={business.name} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
