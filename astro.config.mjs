@@ -1,7 +1,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
-const site = process.env.SITE_URL || 'https://bestcoastcreative.tech';
+// Fixed on purpose: a SITE_URL env var in Vercel points at an older domain.
+const site = 'https://bestcoastcreative.tech';
 
 export default defineConfig({
   site,
